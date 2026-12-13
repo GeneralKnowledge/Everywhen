@@ -1,6 +1,22 @@
 # Everywhen: What to borrow from *The Ides of March*
 
-**Status:** Proposals only. Nothing here changes canon or any other bible document until Reuben picks it.
+**Status:** Reuben's decisions recorded, 13 December 2026 (below). None of them changes canon.
+
+## Decisions (Reuben, 13 December 2026)
+
+| Decision | Proposals | Where it lives now |
+|---|---|---|
+| **Adopt** | P1 mind sheets; P2 drafting watchlist; P3 development vs revision; P4 open-criticisms ledger (kept lightweight); P5 scene cards, with the extra fold and branch fields; P6 patent-case clue schedule; P7 fan-theory table; P10 K3 in the middle; P11 Book One contract; P12 reader questionnaires; P15 a profession as a way of seeing | P1: [writing/MIND_SHEETS.md](../writing/MIND_SHEETS.md). P11: [00-book-one-contract.md](00-book-one-contract.md). P12: [reader_feedback/QUESTIONNAIRE.md](../reader_feedback/QUESTIONNAIRE.md) and its key. P10: in the contract. P2–P7 and P15: to set up when drafting begins. |
+| **Adapt** | P8 information-channel table (a reference table, not another large bible document); P14 the wrong Cinna (carefully; don't force mistaken identity) | Not yet written |
+| **Defer or consider** | P9 consequence chains; P13 check scripts (defer until drafting); P16 debt motif (don't manufacture a slogan) | — |
+
+**K3, more precisely:** it stays the hinge, not the climax, at about **45–50% of the finished manuscript, measured by word count and the reader's experience**, not by its calendar date. W6 is right if the pacing supports that. Recorded in the contract.
+
+**Also decided:** the cosmology is frozen for now. The next work is characters and story. *Ides*'s craft discipline is wanted; its production apparatus isn't.
+
+---
+
+*The original proposals follow, unchanged.*
 **Source:** Reuben's other novel, [GeneralKnowledge/Ides](https://github.com/GeneralKnowledge/Ides), read but not modified. I read the README, the executive overview, the craft documents (`writing/`, `writing/voice/`), the story-design documents (`story/`), the reader-feedback documents, the Book 2 contract and storyboard, and Chapter 2. The repository is over half a million words, so I sampled the manuscript rather than reading all 38 chapters.
 
 ---

@@ -62,7 +62,7 @@ Researched against the Patents Act 1977 and the UK IPO's *Manual of Patent Pract
 
 ## 3. The movements
 
-Six movements over fourteen weeks, early October 2026 to mid-January 2027. Each has an experiment, a consequence, a loss that can't be undone, and a question that drives the next. **◆** marks a Sovereign clue (07, §6). **E1–E9** are the experiments in 08.
+Six movements over fourteen weeks, early October 2026 to mid-January 2027. **K3 sits at about 45–50% of the finished manuscript by word count** ([contract](00-book-one-contract.md)), so Movements I–II, the run-up to it, take close to half the book. Each has an experiment, a consequence, a loss that can't be undone, and a question that drives the next. **◆** marks a Sovereign clue (07, §6). **E1–E9** are the experiments in 08.
 
 ### Movement I — The Brief (W1–W3)
 
