@@ -2,7 +2,7 @@
 
 **Document 3 of 3 in the story bible.** Companion documents: [01 Rules](01-rules.md) and [02 Causal timeline and ledger](02-causal-timeline.md).
 
-**Status:** Draft 1.3.
+**Status:** Draft 1.4, after the editorial review (December 2026): the EEG, handwriting and memo-timestamp reasoning corrected.
 
 - **§3 (the seven anomalies)** and **§4 (revelation order)** complete development stages 1 and 2.
 - **§§1.1–1.9** are the stage 4 character pass. §§1.1–1.6 cover Adam and Nell apart from the mystery, why the relationship was failing anyway, and what reconciliation would mean. §§1.7–1.9 add the relationship's arc movement by movement, Nell's own arc, and what the truth costs each of them.
@@ -201,9 +201,9 @@ There are seven anomalies, in the order the reader meets them. Each one follows 
 |---|---|
 | **Adam's initial interpretation** | A forgery, or a joke. Or he wrote it as a teenager and his hand hasn't changed as much as he thinks. |
 | **Best alternative** | He wrote it himself, years later, during one of his lapses. His mother kept the atlas, but the room wasn't sealed. |
-| **Distinguishing evidence** | The paper matches his primary-school homework book, and that brand was discontinued in Y−28. In W3 the sentence turns up in Nell's account. In W4 the GP letter says that during the sleep study the boy "wrote a short note which he would not show me." He doesn't connect this to the note (fair-play clue). |
+| **Distinguishing evidence** | The paper matches his primary-school homework book, and that brand was discontinued in Y−28 *[an invented detail; keep the brand fictional]*. In W3 the sentence turns up in Nell's account. In W4 the GP letter says that during the sleep study the boy "wrote a short note which he would not show me." He doesn't connect this to the note (fair-play clue). |
 | **Unexplained after Movement III** | Theory B says he must write it in the future and somehow send it back. So, in W6, he writes it himself and puts it in the atlas, which leaves two notes in the same book. |
-| **The break (W8)** | A document examiner compares the two. The letterforms are the same, but the line quality, pressure, size and tremor in the original are a child's. *"Your handwriting, held by a ten-year-old's hand."* Nothing was sent. The boy wrote it (R3). |
+| **The break (W8)** | A document examiner compares the two. She is cautious, as real examiners are: *"The letter construction is consistent with your writing. The execution is consistent with a writer of limited motor development. I can't exclude an adult writing under impairment."* Adam hears the first two sentences. Nell, there with him, hears the third. Together with the GP letter's 1995 "short note", the weight of the evidence is that the boy wrote it (R3), but the handwriting alone doesn't prove it (rules, §8, note 8). |
 | **Relationship consequence** | The sentence Nell has carried for four years existed thirty-one years before she heard it. |
 | **Truth** | It was written at K1, from the script. It is the clearest single image of R2 and R3: matter stays where it is, and content is shared. |
 
@@ -234,7 +234,7 @@ There are seven anomalies, in the order the reader meets them. Each one follows 
 
 **Introduced:** W4 (Movement II). **Fully revealed:** W9. **Ledger:** L12, L13, L14, L18.
 
-**What happens.** A woman Adam doesn't remember ever meeting, Helen Barrow, sends a condolence card. When they meet she asks, *"Did you ever find the earring?"* She knows the word *everywhen*. In his mother's papers, the consultant's 1993 letter to the GP records the ten-year-old Adam speaking fluently about "a green earring… under the fridge", saying *"she says I'm hiding in it"*, and writing a note. The letter is dated thirty-one years before any of these things happened.
+**What happens.** A woman Adam doesn't remember ever meeting, Helen Barrow, sends a condolence card. When they meet she asks, *"Did you ever find the earring?"* She knows the word *everywhen*. In his mother's papers, the consultant's 1995 letter to the GP records the ten-year-old Adam speaking fluently about "a green earring… under the fridge", saying *"she says I'm hiding in it"*, and writing a note. The letter is dated thirty-one years before any of these things happened.
 
 **Clue type:** I (a contemporaneous document), then II (the letter predicts Nell's words), then III (the transcript *is* his Week 6 monologue).
 
@@ -246,7 +246,7 @@ There are seven anomalies, in the order the reader meets them. Each one follows 
 | **The trap (Theory A's best move)** | Adam read *"she says I'm hiding in it"* in W4, and then steered the W6 argument towards it. Did he cause it? Then he finds the Y−5 email, which shows it was already Nell's phrase (L18). That has an origin. The sentence doesn't (L4). |
 | **The revelation (W9)** | Barrow finds her original notebook, a verbatim transcript of the boy's twenty-four minutes. Reading it, Adam recognises **his own monologue from Wednesday night in Week 6**, line for line, including the answer *"Everywhen"* to a question he heard and dismissed as tiredness. |
 | **Fair-play clue** | The K3 chapter contains Barrow's voice asking *"Can you tell me where you are, Adam?"* and the smell of collodion. A reader who remembers the GP letter can get there before he does. |
-| **Truth** | K1 is a gap end of the Knot. Barrow transcribed the script. Her timestamps are offset from Adam's clock by the difference between the 1993 and present-day broadcast times, but the intervals match his Wednesday night minute for minute from the start of the forecast. A careful reader with a stopwatch can confirm it. |
+| **Truth** | K1 is a gap end of the Knot. Barrow transcribed the script. Her timestamps are offset from Adam's clock by the difference between the 1995 and present-day broadcast times, but the intervals match his Wednesday night minute for minute from the start of the forecast. A careful reader with a stopwatch can confirm it. |
 
 ---
 
@@ -260,10 +260,10 @@ There are seven anomalies, in the order the reader meets them. Each one follows 
 
 | | |
 |---|---|
-| **Adam's initial interpretation** | A glitch, or a hoax. Then he checks: it was recorded on his own phone. That's when he forms the loop hypothesis. He will record it himself, on Thursday, and it will somehow come back. |
+| **Adam's initial interpretation** | A glitch, or a hoax. Then he checks: it was recorded on his own phone. That's when he forms the loop hypothesis. He will record it himself, on Thursday, and it will somehow come back. He deals with the Tuesday timestamp explicitly: *a file that arrives gets stamped when it arrives.* So the timestamp can't decide the question (document 02, §6a). |
 | **Best alternative** | He recorded it himself, half asleep. He'd been brooding about Nell. The title is just a word he typed. |
 | **Movement III (the test)** | The loop model predicts what comes next: the GP letter's line, *"she says I'm hiding in it"*, will be said. On Wednesday, Nell says it. Satisfied that the model holds, Adam spends Wednesday night "closing the loops". At 00:50 he records the memo deliberately and titles it "Thursday" to match. |
-| **The contradiction (W7)** | Both recordings have Radio 4 in the background. Adam checks the forecast text against the public archive. **The original's forecast is Tuesday's, not Thursday's.** It was recorded on Tuesday at 00:50, in his flat, by him. Nothing came back from Thursday. The loop model needs a sender, and there wasn't one. |
+| **The contradiction (W7)** | Both recordings have Radio 4 in the background. Through his firm's weather-data channel, Adam gets the Met Office transcripts for both nights. **The original's forecast is Tuesday's, not Thursday's**, and the two recordings are different performances. So the audio was captured on Tuesday at 00:50, in his flat, by him. Nothing arrived from Thursday. The loop model needs a sender, and there wasn't one. |
 | **What it exposes** | An assumption he has never examined: that he was only ever in one moment at a time. |
 | **What it revives** | Theory A (sleep-recording), which leads to a worse question: then how did Tuesday's Adam know the words? |
 | **Fair-play clue** | Under the title, in small grey type, the list says **"Today 00:50"**. A careful reader can see on Tuesday that "Thursday" is a typed title, not a date. The shipping forecast has been in the book since its first page. |
@@ -302,9 +302,9 @@ There are seven anomalies, in the order the reader meets them. Each one follows 
 
 | | |
 |---|---|
-| **Adam's initial interpretation** | A neurological quirk. Embarrassing, and nothing to do with the anomalies. |
-| **Best alternative** | Absence epilepsy or a dissociative condition, which would explain the memo, the text and the note without anything strange happening: he does things and doesn't remember them. *This is Theory A at its strongest.* |
-| **Distinguishing evidence** | Barrow's notebook records that **the EEG stayed normal during the episode**: no spike-and-wave activity, fully fluent speech. An absence seizure doesn't look like that. And what he did in the gaps contains information he couldn't yet have had. |
+| **Adam's initial interpretation** | A neurological quirk. Embarrassing, and nothing to do with the anomalies. His file says "non-epileptic", and he has always taken that to mean "nothing". |
+| **Best alternative** | A dissociative or sleep-related condition, or a focal seizure disorder that scalp EEG missed. Any of these would explain the memo, the text and the note without anything strange happening: he does things and doesn't remember them. *This is Theory A at its strongest, and the EEG doesn't defeat it.* |
+| **Distinguishing evidence** | **Only the information.** What he said and wrote in the 1995 gap contains things he couldn't yet have known. Barrow's notebook records a normal EEG, but that only rules out typical absences. It's consistent with the dissociative reading, and the book must say so (rules, §8, note 7). If anyone in the book treats the EEG as proof, it's Adam, too eagerly, and Nell or the colleague corrects him. |
 | **Unexplained, and left that way** | Why him (document 01, §8). |
 | **Relationship consequence** | He has to tell Nell. Telling her means admitting that he has hidden something from her all along, and that the evidence for his "crazy theory" is something he concealed. |
 | **Truth** | Every lapse he has ever had was a near-fold: a fold that began to open and failed, with nothing shared (rules, R12). K1 and K2 are the two that opened all the way. He has been, in Nell's word, *everywhen* all his life. Mostly it has been an almost. |
@@ -384,7 +384,7 @@ The agreed order of work is below. The standing rule is **don't expand the cosmo
   - Shared and local content are separated (rules, §3a).
   - Calendar dates are explicit wherever a window crosses midnight.
   - The Knot script has been redone minute by minute, with an artefact count.
-- ✅ **Stage 4: build the relationship around the mystery** (draft 1.2, §§1.1–1.6). Still open: Nell's gaps, Margaret and the atlas note, and whether to keep the pregnancy scare. The questions below were the brief for the pass. The fold should explain their conflicting memories. It shouldn't explain away their relationship problems. Questions to answer:
+- ✅ **Stage 4: build the relationship around the mystery** (drafts 1.2–1.3, §§1.1–1.9). Still open: Nell's gaps, Margaret and the atlas note, and whether to keep the pregnancy scare. The questions below were the brief for the pass. The fold should explain their conflicting memories. It shouldn't explain away their relationship problems. Questions to answer:
   - What Nell wants apart from Adam.
   - Why the relationship was already deteriorating before the Knot.
   - What Adam genuinely loved about her, and what made living with him difficult.

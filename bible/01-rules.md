@@ -2,7 +2,7 @@
 
 **Document 1 of 3 in the story bible.** Companion documents: [02 Causal timeline and ledger](02-causal-timeline.md) and [03 Character and revelation](03-character-and-revelation.md).
 
-**Status:** Draft 1.1, after the continuity audit. Covers development stages 1 to 3 (anomalies, competing explanations, causal structure). It's for the author only. Adam never puts this document together in the story, but a careful reader should be able to work out most of it.
+**Status:** Draft 1.3, after the editorial review (December 2026). Earlier: 1.1, the continuity audit. Covers development stages 1 to 3 (anomalies, competing explanations, causal structure). It's for the author only. Adam never puts this document together in the story, but a careful reader should be able to work out most of it.
 
 **Markers used throughout the bible:**
 
@@ -78,7 +78,7 @@ After that, the fold lasts as long as (a) and (c) hold at **every** end. It clos
 
 *Timing for drafting:* at K2, K3 and T, Radio 4's schedule is the same, so clock times line up (*Sailing By* at ~00:45, the forecast at 00:48, ending at about 00:58, then the sign-off, the national anthem, and the pips and the World Service at 01:00). The fold opens at 00:48 (F+0) and runs 24 minutes. At K2 it closes at 01:12 (F+24), when Nell walks back into the kitchen carrying a bag. A woman *leaving* is a different situation from a woman *asking where he is*, so the rhyme breaks.
 
-K1 lines up on F+0, **not on the clock**. If the 1993 late forecast went out at a different time, Barrow's timestamps are offset from Adam's by exactly that difference. That is consistent with the rules, and it's a gift to a careful reader. *(Research note 2 in §8 puts the early-1990s forecast at ~00:33, so the K1 offset is about 15 minutes. Research note 3 explains why the date of K1 now matters.)*
+K1 lines up on F+0, **not on the clock**. If the 1995 late forecast went out at a different time, Barrow's timestamps are offset from Adam's by exactly that difference. That is consistent with the rules, and it's a gift to a careful reader. *(Research note 2 in §8 puts the early-1990s forecast at ~00:33, so the K1 offset is about 15 minutes. Research note 3 explains why the date of K1 now matters.)*
 
 **R6. Each fold has one lucid end; the others are gaps. [provisional]**
 The lucid end is the moment whose own circumstances supply local reasons for the script. Adam lives that end fully and remembers it.
@@ -155,7 +155,7 @@ The brief's rule is that an early explanation should be locally correct but glob
 
 | Theory | What it gets right | Where it breaks | What it is actually seeing |
 |---|---|---|---|
-| **A: it's psychological** | Adam really did produce every artefact himself. His memory really has gaps, which a doctor once investigated as absence seizures. Priming really does shape the Week 6 argument, because he steers it. | Documents written in 1993 contain words he hasn't said yet (Anomaly 4). His EEG was normal *during* a gap (Anomaly 7). | The gaps (R6, R10). |
+| **A: it's psychological** | Adam really did produce every artefact himself. His memory really has gaps, which doctors investigated in childhood and, after a normal EEG, filed as non-epileptic. Priming really does shape the Week 6 argument, because he steers it. **The EEG never refutes Theory A**: a normal recording during an episode is what a dissociative or sleep-related explanation predicts (research note 7). | Only one thing breaks it: documents made in 1995 (the GP letter, Barrow's notebook, the atlas note) contain information that didn't exist yet (Anomalies 2 and 4). | The gaps (R6, R10). |
 | **B: it's a causal loop** | Closed loops of content are real and they balance: the sentence, the word, the memo's title. Adam really does make the memo and the note. | The memo's background radio dates the original to Tuesday (Anomaly 5). The note was written by a child's hand (Anomaly 2). Nothing ever travelled. | The script, and R9. |
 | **C: his model of existence is wrong** | Moments aren't self-contained, and some nights are the same night. | Nothing breaks it, but the novel never has to prove it as metaphysics. It can remain an interpretation (ending requirement 3). | The structure itself. |
 
@@ -163,7 +163,7 @@ The brief's rule is that an early explanation should be locally correct but glob
 
 | Mechanic (from the brief) | Where it lives in this design |
 |---|---|
-| 1. Temporal adjacency | R5. The Knot joins a night in 1993, a night four years ago and a night in Week 6. The shipping forecast is the recurring "peculiar detail". |
+| 1. Temporal adjacency | R5. The Knot joins a night in 1995, a night four years ago and a night in Week 6. The shipping forecast is the recurring "peculiar detail". |
 | 2. Causality as a constraint, not a direction | R1, R4 and R9. The Knot script has no first line. |
 | 3. Information has a provenance problem | R9 and the ledger. Two phrases are deliberately paired. *"You're hiding in it"* has a findable origin (Nell's own phrase, attested in an old email). *"I already know how this ends"* has none. Adam has to learn to tell them apart. |
 | 4. Perception is not control | R6 and R8. Adam's attempt to fold deliberately in Movement V fails. |
@@ -199,34 +199,57 @@ This section records what the first research pass found, what each finding means
 **1. The late shipping forecast today.** *Sailing By* plays "at around 00:45". The forecast goes out at **00:48** and "finishes at approximately 00:58". After it come a general weather report, the sign-off, the national anthem, the closedown, and then the BBC World Service "after the pips of the Greenwich Time Signal at 01:00". ([Shipping Forecast](https://en.wikipedia.org/wiki/Shipping_Forecast); [Sailing By](https://en.wikipedia.org/wiki/Sailing_By))
 - *Design:* this matches R5a. The anthem and the pips are now fixed texture for F+10 to F+12 at K2, K3 and T.
 
-**2. The early 1990s.** Before October 1995 the late forecast went out about fifteen minutes earlier, at roughly **00:33**. Simon Elmes, as quoted in a radio blog, has it "in those days fifteen minutes earlier at midnight-thirty". A 1995 plan to move it further provoked "angry newspaper editorials". ([Walmsley's history](http://andywalmsley.blogspot.com/2015/01/a-brief-history-of-shipping-forecast.html); [Shipping Forecast](https://en.wikipedia.org/wiki/Shipping_Forecast))
-- *Design:* at K1, F+0 falls at **~00:33**. Barrow's watch therefore reads about 15 minutes earlier than Adam's clock at every line of the script. That is the offset the W9 reveal depends on. It's verifiable, and the reader can work it out.
-- *Still to verify:* the exact 1993 time, and what followed the forecast in 1993 (closedown, and whether the World Service was simulcast overnight). Source: BBC Genome (Radio Times listings).
+**0. The year. This corrects draft 1.2.** The opening has the BBC switching off long wave "in June", which happened on 27 June 2026 (note 5). That pins **Y = 2026**. Every earlier draft called K1 "1993", but Y−31 is **1995**. Draft 1.3 fixes this throughout. The knock-on dates:
 
-**3. *Sailing By* in 1993. This one is important.** According to *The Sunday Times* of 29 August 1993 (via the blog), *Sailing By* was **dropped from weekday schedules** that year to save money, and was reinstated later, by 1995 according to Wikipedia.
-- *Design:* the date of K1 now matters. There are two options:
-  - **(i)** Set K1 before the cut, in spring or early summer 1993, or on a weekend. *Sailing By* then plays at every end, so the motif is unbroken.
-  - **(ii)** Keep K1 in a weekday after August 1993, so that at K1 the forecast simply starts with no tune before it. The rhyme still holds, because the anchor is the forecast, not the tune (R5a). And a reader who knows radio history gets a quiet confirmation that the bible's date is right.
+| Label | Year | Check |
+|---|---|---|
+| Y−33, Adam's father leaves | 1993 | Adam is 8 |
+| Y−31, K1 | **1995** | Adam is 10 |
+| Y−12, the swallow tiles first made | 2014 | |
+| Y−8, Adam buys the flat | 2018 | |
+| Y−4, K2 | 2022 | Clear of the 2020–21 lockdowns, which matters because Nell shops on Raeburn Place that afternoon |
+| Y, the present action | 2026 | W1 is in the autumn |
 
-  *Recommendation:* **(i)** for now. It's simpler, and the tune is the image readers will remember.
+**2. The 1995 broadcast.** Until October 1995 the late forecast went out about fifteen minutes earlier than now, at roughly **00:33**. Simon Elmes, as quoted in a radio blog, has it "in those days fifteen minutes earlier at midnight-thirty". Then the *Late Book* slot, from October 1995, pushed it later. ([Walmsley's history](http://andywalmsley.blogspot.com/2015/01/a-brief-history-of-shipping-forecast.html); [Shipping Forecast](https://en.wikipedia.org/wiki/Shipping_Forecast))
+- *Design:* **K1 is a weekday night before October 1995**, provisionally May 1995. F+0 falls at **~00:33** by Barrow's watch, so her timings run about 15 minutes behind Adam's clock.
+- The W9 reveal doesn't depend on the offset. It depends on the **intervals**, which match minute for minute from F+0. The offset is a bonus for a careful reader, and it survives even if the exact 1995 time turns out to be a minute or two different.
+- *Still to verify:* the exact time in May 1995, and what came on either side of the forecast. Source: BBC Genome (Radio Times listings).
 
-**4. Sea areas.** Forth is a sea area throughout. In 1993 the area now called FitzRoy was still **Finisterre** (it was renamed in 2002). German Bight and the Utsires all exist by 1993.
-- *Design:* any forecast quoted at K1 must say "Finisterre". Any forecast at K2, K3 or T must say "FitzRoy". This is a free fair-play detail.
+**3. *Sailing By* in 1995.** According to *The Sunday Times* of 29 August 1993 (via the blog), *Sailing By* was **dropped from weekday schedules** to save money. It was reinstated later, in 1995 according to Wikipedia, but the month isn't known.
+- *Design:* **the K1 script does not use the tune.** At K1, Barrow's radio plays whatever came before the forecast in May 1995. The anchor is the forecast itself (R5a), so nothing depends on *Sailing By* being there.
+- If BBC Genome shows the tune was back by May 1995, it can be added as texture. If it wasn't, a reader who knows radio history gets a quiet confirmation that the date is right.
+
+**4. Sea areas.** Forth is a sea area throughout. In 1995 the area now called FitzRoy was still **Finisterre** (it was renamed in 2002).
+- *Design:* any forecast quoted at K1 must say "Finisterre". Any forecast at K2, K3 or T must say "FitzRoy".
+- Real forecasts give each area's conditions in a fixed order: wind, sea state, weather, visibility (e.g. "West 5 or 6. Rough. Showers. Good, occasionally moderate."). The opening now follows this order.
 
 **5. Long wave.** The BBC stopped long-wave broadcasting on **27 June 2026**.
-- *Design option:* Adam's father's old long-wave set has gone silent this year, so he listens on DAB. That gives a small, true image of losing a channel to the past, if wanted. Barrow's 1993 radio would have been long wave or FM.
+- *Design:* Adam's father's old long-wave set has gone silent this year, so he listens on DAB. This is in the opening, and it is what pins Y = 2026 (note 0). Barrow's 1995 radio would have been long wave or FM.
 
 **6. Looking up a past forecast.** The Met Office says "we do not keep an archive of the recordings, only the transcripts". It has released a past forecast transcript in response to a request under the Environmental Information Regulations, and it directs requests for recordings to the BBC. ([Met Office disclosure log](https://acct.metoffice.gov.uk/binaries/content/assets/metofficegovuk/pdf/about-us/legal/foi-disclosure/20190401-disclosure-log_individual-record-2018-19-0002.pdf))
 - *Design:* this suits Adam's job. Loss adjusters handle weather evidence for storm claims as a matter of routine. In W7 he gets the Tuesday and Thursday transcripts through his firm's usual weather-data channel, and they come back within days. The public route, a request under the Regulations, can take about 20 working days, which is too slow for W7.
 - *Still to verify:* whether BBC Sounds keeps the late forecast for replay. The BBC page was blocked during research.
 
-**7. EEG.** Typical absence seizures show generalised **~3 Hz spike-and-wave** discharges at the same time as the episode, and hyperventilation often provokes them. A normal EEG *recorded during* a captured episode argues strongly against absence epilepsy. *(Standard clinical teaching. Confirm the wording with a clinical neurophysiologist before the Barrow chapter.)*
-- *Design:* Barrow's note "no epileptiform activity throughout the episode" carries the weight of Anomaly 7. A 1993 sleep-deprived EEG with an overnight technician is plausible.
+**7. EEG. Corrected in draft 1.3, after the editorial review.** Draft 1.2 treated Barrow's normal EEG as evidence *against* any neurological explanation. That overstated it, and the bible now says something narrower:
+- **What a normal EEG during an episode does show:** it argues against *typical absence epilepsy*, where generalised ~3 Hz spike-and-wave discharges coincide with each episode. A 24-minute stretch of fluent speech wouldn't look like an absence in any case.
+- **What it doesn't show:** that nothing neurological or psychological is going on. Scalp EEG can miss some focal seizures, particularly deep or frontal ones. And a normal recording during an episode is exactly what a clinician would expect from a **dissociative (functional) episode** or a **sleep-related one**, such as confusional arousal or sleep talking on a sleep-deprived night.
+- *Design consequences:*
+  - In 1995 the consultant concludes "non-epileptic, probably dissociative or parasomniac; fluent confabulation". That is a reasonable reading of the evidence, not a cover-up. Barrow disagreed privately, but couldn't say why in clinical terms.
+  - **The EEG is never evidence for the fold.** It moves Adam's childhood label from "absences" to something vaguer, and that's all. Theory A survives it.
+  - What breaks Theory A is only **information**: documents made in 1995 that contain things that didn't exist yet (§5).
+  - The W8 to W9 scenes must never have anyone say "the EEG proves it wasn't his brain".
+- *Still to verify:* confirm the wording with a clinical neurophysiologist before the Barrow chapter, including what a 1995 children's sleep-deprived EEG involved.
 
-**8. Handwriting.** Forensic document examiners judge a writer by line quality, fluency, pressure, proportion and how the letters are constructed. Copying another person's letterforms usually shows up as a loss of fluency. *(General principle. Consult an examiner on whether "an adult's letterforms made with a child's motor control" is something they would actually say, and how cautiously.)*
-- *Design:* the W8 examiner should hedge, as real ones do: "consistent with", not "proves".
+**8. Handwriting. Tightened in draft 1.3.** Forensic document examiners judge a writer by line quality, fluency, pressure, proportion and how the letters are constructed. Their conclusions are graded and cautious.
+- *What an examiner can and can't say:* they cannot date pencil on paper reliably. And poor line quality has rival explanations: an adult writing slowly, in poor light, impaired, or with the wrong hand. So the W8 examiner should say something like: *"The letter construction is consistent with your writing. The execution is consistent with a writer of limited motor development. I can't exclude an adult writing under impairment."*
+- That leaves Theory A an exit: Adam wrote it as an adult during a lapse. The handwriting supports the fold; it doesn't prove it. What closes the exit is the paper together with the GP letter: "wrote a short note which he would not show me", in 1995.
+- *Option to strengthen it (not yet adopted):* indented writing. If the boy tore the sheet from his homework book and his mother kept the book, the page beneath may still carry the impression of the sentence. ESDA examination can recover indentations like this. That would tie the note to the 1995 book physically, not just by opinion. It's a real technique and a strong fair-play object, but it adds a scene, so it needs Reuben's decision.
 
-**9. Voice-memo apps.** *Not yet checked.* Confirm how a typed title and the recording date appear in the recordings list for the phone Adam is likely to own. The W6 fair-play clue ("Today 00:50") depends on it.
+**9. Voice-memo apps.** *Not yet checked.* Confirm how a typed title and the recording date appear in the recordings list for the phone Adam is likely to own. The W6 fair-play clue ("Today 00:50") depends on it. If the app shows only a date, the clue becomes "Tue" under the title, which works just as well.
+
+**10. Street geography.** *To verify on a map:* the order of the side streets down Leith Walk. The opening now has Adam park off McDonald Road and pass Iona Street on the way down.
+
+**11. The forecast's spoken introduction.** *To verify against a recording:* the exact words and the way the issue time is read out. The opening gives the issue time in figures for now.
 
 ### Cultural note: the word *everywhen*
 
@@ -234,5 +257,12 @@ Stanner coined *everywhen* in an attempt to convey, in English, something of how
 
 - **The fold mechanics are this novel's invention.** They must never be presented as an Indigenous Australian worldview, nor as a "discovery" of one. Nobody in the book, including the narrator, should claim the Dreaming "explains" Adam.
 - **The word can keep its mystery without pretending it has no history.** If Stanner's book on his father's shelf is how Adam's family came by the word, Adam can find that out. When he does, he should come to understand it as a word someone made to describe *other people's* understanding of time, not as a key to his own condition. That distance is honest, and it fits the book's theme of the limits of explanation.
-- **What the first research pass found.** In "The Dreaming" (1953, collected in *White Man Got No Dreaming*, 1979), Stanner described the concept as best understood by outsiders as "a complex of meanings", and coined *everywhen* for it ([The Dreaming](https://en.wikipedia.org/wiki/The_Dreaming)). The English words "Dreaming" and "Dreamtime" are themselves contested. One account calls "Dreamtime" a mistranslation, and some Aboriginal groups object to "Dreaming" because it suggests something unreal. Language-specific terms include *Jukurrpa* (Warlpiri), *Tjukurpa* (Pitjantjatjara) and *Altjira* (Arrernte). So the word Adam inherits is already a translation of a translation, made by an outsider. That fits the book's theme, but it must be handled with care, not borrowed for its depth.
-- **The research pass should read Stanner properly**, along with Aboriginal writing on the Dreaming and later criticism of his framing, before any scene leans on the word's origin. Consider a sensitivity read if that scene stays.
+- **What the first research pass found.** Stanner described the concept as best understood by outsiders as "a complex of meanings", and is credited with the term *everywhen* for it. The source is usually given as his essay "The Dreaming", collected in *White Man Got No Dreaming* (1979). *[Verify the essay's first publication and date at source. Draft 1.2 said 1953, which hasn't been checked.]* ([The Dreaming](https://en.wikipedia.org/wiki/The_Dreaming)). The English words "Dreaming" and "Dreamtime" are themselves contested. One account calls "Dreamtime" a mistranslation, and some Aboriginal groups object to "Dreaming" because it suggests something unreal. Language-specific terms include *Jukurrpa* (Warlpiri), *Tjukurpa* (Pitjantjatjara) and *Altjira* (Arrernte). So the word Adam inherits is already a translation of a translation, made by an outsider. That fits the book's theme, but it must be handled with care, not borrowed for its depth.
+- **The research pass should read Stanner properly**, along with Aboriginal writing on the Dreaming and later criticism of his framing, before any scene leans on the word's origin.
+
+**Drafting rules for the word (added in draft 1.3, after the editorial review):**
+1. **It is never the name of the mechanism.** The bible's working terms are *fold*, *end* and *gap*. *Everywhen* appears only as something a person says: the boy at K1, Adam at K2 and K3, and Nell quoting it. Nobody, the narrator included, uses it to label what is happening.
+2. **No character explains the Dreaming.** The novel doesn't summarise, paraphrase or borrow Aboriginal cosmology, and no scene treats it as a precedent for Adam's experience.
+3. **When Adam finds the word's source, he gives it back.** He finds Stanner's book on his father's shelf, Theory A's ordinary source. In that scene he realises the word was made by an outsider to describe other people's understanding of time, and that he has no claim on it as an explanation of his own. His relief that the word has an ordinary history, and his discomfort at having used it, belong in the same scene.
+4. **The title is provisional until that scene is written.** If the book can't hold rule 3 honestly, the title should change.
+5. **A sensitivity read** by an Aboriginal reader, or someone qualified to advise, comes before any submission.

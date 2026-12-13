@@ -2,7 +2,7 @@
 
 **Document 2 of 3 in the story bible.** Companion documents: [01 Rules](01-rules.md) and [03 Character and revelation](03-character-and-revelation.md).
 
-**Status:** Draft 1.1, after the continuity audit. This is the hidden truth in calendar order, with every significant object, message and phrase accounted for. If the novel contains a loop, the loop has to balance here.
+**Status:** Draft 1.3, after the editorial review (December 2026): K1 corrected to 1995, and an evidence audit added (§6a). Earlier: 1.1, the continuity audit. This is the hidden truth in calendar order, with every significant object, message and phrase accounted for. If the novel contains a loop, the loop has to balance here.
 
 ## 1. Conventions
 
@@ -64,7 +64,7 @@ What passes each way:
 |---|---|---|
 | Y−33 | Adam is 8. His father leaves. His father's books stay on the shelf, among them Stanner's *White Man Got No Dreaming*, which contains the essay "The Dreaming" and the word *everywhen* (see the cultural note in rules, §8). | L5 |
 | Y−32 | Adam's "going away" episodes begin. His mother's phrase for them is *"he goes away"*. The GP refers him for investigation. | |
-| **Y−31, K1** | Adam is 10, in an overnight sleep-deprived EEG. The technician, **Helen Barrow**, keeps Radio 4 on low against the rules. From F+0 to F+24 he is fluent, adult in register and calm. Barrow transcribes what he says and does, timed by her own watch. He takes paper from his homework book, writes a sentence and puts it in the atlas he brought with him. **The EEG stays normal throughout, with no epileptiform activity.** He keeps one dream image: a kitchen with blue swallows on the tiles, and a woman wearing one green earring lifting a bag. | L2, L12, L15 |
+| **Y−31 (1995), K1** | A weekday night before October, provisionally May (rules, §8, research notes 0–3). Adam is 10, in an overnight sleep-deprived EEG. The technician, **Helen Barrow**, keeps Radio 4 on low against the rules. From F+0 to F+24 he is fluent, adult in register and calm. Barrow transcribes what he says and does, timed by her own watch. He takes paper from his homework book, writes a sentence and puts it in the atlas he brought with him. **The EEG shows no epileptiform activity.** This rules out typical absences and nothing more (rules, §8, research note 7). He keeps one dream image: a kitchen with blue swallows on the tiles, and a woman wearing one green earring lifting a bag. | L2, L12, L15 |
 | Y−31 + 2 weeks | The consultant's letter to the GP summarises Barrow's notes. A carbon copy goes to his mother. The atlas goes back on his bedroom shelf. | L13 |
 | Y−30 | Adam is 11. He writes a school essay, "My Worst Dream", describing the kitchen and the swallow tiles. His mother keeps it. | L15 |
 | Y−12 | The swallow tile pattern goes into production for the first time. | L16 |
@@ -73,9 +73,9 @@ What passes each way:
 | Y−6 / Y−5 | Adam meets **Nell Imrie**, and she moves in. In a Y−5 email Nell writes "you're hiding in it again". | L18 |
 | Y−5 | Margaret's illness begins, and Adam becomes her carer at weekends. There is a pregnancy scare *[provisional]*: the test is negative, and Nell sees his relief. Nell wants to retile the kitchen and Adam refuses ("your swallows"). See document 03, §1.3. | |
 | **Y−4, Thu** | That afternoon Nell buys green glass earrings. They argue all evening. At ~23:30 she takes off an earring and it falls under the fridge. She doesn't notice. | L1 |
-| **Y−4, Fri 00:45–01:30 (K2)** | At **00:45** Adam turns the radio on (*Sailing By*). **00:48 to 01:12** is the gap (§4). At **01:02** Nell lifts her bag from the kitchen chair and goes to the bedroom to pack. At **01:10** the text arrives from the kitchen. At **01:12** Nell appears in the doorway with the bag: *"Then I'll go."* The fold closes. At ~**01:20** Nell rings Jo from the stair: *"I've told him I'm going."* At **01:30** Adam writes in his diary. He uses the **Thursday** page, as people do after midnight: *"N. said she's going. Didn't argue. Don't understand."* | L4, L5, L8, L10, L17, P1 |
+| **Y−4, Fri 00:45–01:30 (K2)** | At **00:45** Adam turns the radio on (*Sailing By*). **00:48 to 01:12** is the gap (§4). At **01:02** Nell lifts her bag from the kitchen chair and goes to the bedroom to pack. At **01:10** the text arrives from the kitchen. At **01:12** Nell appears in the doorway with the bag: *"Then I'll go."* The fold closes. At ~**01:20** Nell rings Jo from the stair: *"I've told him I'm going."* At **01:30** Adam writes in his diary. He uses the **Thursday** page, as people do after midnight: *"N. said she's going. Didn't argue. Don't understand."* At ~**01:35**, without opening it, he archives his thread with Nell so that her name stops sitting at the top of his messages. He doesn't see the 01:10 text he sent. His diary for Friday has the line *"Archived N. Couldn't look."* | L4, L5, L8, L10, L17, P1 |
 | Y−3 to Y−1 | Nell is with Callum. She turns down his invitation to move into his house in Fife (document 03, §1.1). | |
-| Y−4 to Y | They have no contact. Adam gets a new handset but **keeps his number**, and puts the old phone in a drawer. Nell keeps her number and her message history. | L8, L10 |
+| Y−4 to Y | They have no contact. Adam gets a new handset but **keeps his number**, and puts the old phone in a drawer. **He sets the new phone up from scratch and doesn't transfer his messages**, so their thread exists only on the old phone. Nell keeps her number and her message history. | L8, L10 |
 | Y, two months before W1 | Adam's mother, Margaret Rennick, dies. | |
 | **W0** | The funeral. A death notice runs in *The Scotsman*. | L14 |
 | **W1 Thu ~21:10** | The fridge breaks. Moving it, Adam finds the earring, puts it in his coat pocket and knows he'll lose it tomorrow (F1). He decides to hand it back to Nell in person. | L1, L1c |
@@ -89,9 +89,9 @@ What passes each way:
 | W6 Tue–Wed | Adam obeys the memo and puts Nell off. On Wednesday evening she comes to the flat. In the kitchen she says *"You're hiding in it, Adam,"* and *"Maybe I should just go."* She leaves at ~23:30. | L18 |
 | **W6 Thu 00:45–01:12 (K3)** | Adam is alone in the kitchen with the radio on, "closing the loops". He is lucid for the whole of the §4 script. At 01:10 he texts Nell. | L3, L4, L5, L7, L9, L11 |
 | W6 Thu | At 01:10 Nell receives a text identical, word for word, to the one she got four years before, in the same thread from the same number. That evening, she doesn't come. She accepts the job in Lisbon. | L11 |
-| **W7** | Adam compares the two memos he has made this week. Through his firm's weather-data channel he gets the Met Office transcripts for both nights, which the Met Office keeps as transcripts, not recordings. Tuesday's background forecast doesn't match Thursday's (**the contradiction**). Nell sends a screenshot of her thread showing both texts, at Fri 01:10 four years ago and Thu 01:10 this week: *"Is this a joke?"* | L6, L7, L11 |
+| **W7** | Adam compares the two memos he has made this week. Through his firm's weather-data channel he gets the Met Office transcripts for both nights, which the Met Office keeps as transcripts, not recordings. Tuesday's memo has Tuesday's forecast in the background, and the two recordings are two different performances: different breaths, different pauses (**the contradiction**; see §6a for why this beats the timestamp). Nell sends a screenshot of her thread showing both texts, at Fri 01:10 four years ago and Thu 01:10 this week: *"Is this a joke?"* | L6, L7, L11 |
 | **W8** | A document examiner reads the two atlas notes. | L2, L3 |
-| **W9** | Barrow finds her notebook. Its timings are offset from Adam's clock by exactly the difference between the 1993 and present-day broadcast times, but they match his Wednesday night **minute for minute from F+0**. Adam re-hears the Y−4 memo, finds the essay and dates the tiles. | L8, L12, L15, L16 |
+| **W9** | Barrow finds her notebook. Its timings are offset from Adam's clock by exactly the difference between the 1995 and present-day broadcast times, but they match his Wednesday night **minute for minute from F+0**. Adam re-hears the Y−4 memo, finds the essay and dates the tiles. | L8, L12, L15, L16 |
 | W10–W11 | Adam tries to fold deliberately and fails (rules, R8). | |
 | W12–W14 | Movement VI. Nell leaves in W14. The ending is **[open]**. | |
 
@@ -106,17 +106,17 @@ This is the single most important continuity reference in the bible. The K3 chap
 
 | F+ | K3 clock (Thu W6) | K3: kitchen, alone (lucid) | K2 clock (Fri Y−4) | K2: kitchen, Nell present (gap) | K1: sleep study, Barrow present (gap) |
 |---|---|---|---|---|---|
-| −3 | 00:45 | *Sailing By* on the radio. He sits at the table. | 00:45 | He turns the radio on mid-argument. Nell: *"You turned the radio ON."* | ~00:30 by Barrow's watch. *Sailing By* on her radio. This requires K1 to fall before the late-August 1993 weekday cut, or on a weekend (rules, §8, research note 3). |
+| −3 | 00:45 | *Sailing By* on the radio. He sits at the table. | 00:45 | He turns the radio on mid-argument. Nell: *"You turned the radio ON."* | ~00:30 by Barrow's watch. Her radio plays whatever came before the forecast in May 1995 *[verify on BBC Genome]*. The script doesn't depend on *Sailing By* (rules, §8, research note 3). |
 | 0 | 00:48 | The forecast begins. The fold opens. | 00:48 | The forecast begins. Gap. | The forecast begins. Barrow notes the boy's eyes open, and that he is calm. |
-| 1 | 00:49 | **"Right. Start with what's physical."** He sets out the atlas (with the 1993 note in it), the GP letter and his old phone. | 00:49 | He says it, and starts moving things on the table (keys, the salt, her glass) as if setting out evidence. | Says it. Barrow notes *"adult phrasing"*. He arranges the things on his bed tray. |
+| 1 | 00:49 | **"Right. Start with what's physical."** He sets out the atlas (with the 1995 note in it), the GP letter and his old phone. | 00:49 | He says it, and starts moving things on the table (keys, the salt, her glass) as if setting out evidence. | Says it. Barrow notes *"adult phrasing"*. He arranges the things on his bed tray. |
 | 2 | 00:50 | Records a memo on his **current** phone: **"Don't ask her about Thursday."** Titles it "Thursday". *(F3 runs at the same minute; see below.)* | 00:50 | Records the same on his **old** phone, held low because Nell is in front of him. She hears herself spoken of in the third person. | No phone. Holds his hand to his ear "as if on the telephone" and says it. |
 | 4 | 00:52 | **"The green earring was under the fridge. I'd never seen it."** | 00:52 | Nell, who hasn't yet noticed she has lost one, touches her ear. | Barrow writes it down verbatim. |
 | 6 | 00:54 | Writes **"I already know how this ends"** on exercise paper and reads it aloud. | 00:54 | Writes it on the kitchen notepad and says it with her in front of him. | Asks for nothing. Takes paper from his homework book and writes it. Won't show Barrow. |
 | 8 | 00:56 | **"She says I'm hiding in it."** | 00:56 | Nell hears her own phrase used about her. | Barrow notes it verbatim. |
 | 10 | 00:58 | **Hears** a woman's voice, which he takes for tiredness: Barrow's and Nell's blurred into one, *"Can you tell me where you are, Adam?"* For a second it sounds like Nell. He smells something sharp and chemical (collodion). Answers aloud: **"Everywhen."** | 00:58 | Nell: *"Where are you, Adam?"* He answers **"Everywhen."** | Barrow: *"Can you tell me where you are, Adam?"* He answers **"Everywhen."** |
-| ~10–12 | ~00:58–01:00 | The forecast ends (~00:58), then the sign-off, the national anthem, and the pips and the World Service at 01:00. He doesn't notice. The fold doesn't depend on it (rules, R5a). | ~00:58–01:00 | The same on his radio. | ~00:43 by Barrow's watch. The forecast ends. What followed in 1993 is *[to verify on BBC Genome]*. |
+| ~10–12 | ~00:58–01:00 | The forecast ends (~00:58), then the sign-off, the national anthem, and the pips and the World Service at 01:00. He doesn't notice. The fold doesn't depend on it (rules, R5a). | ~00:58–01:00 | The same on his radio. | ~00:43 by Barrow's watch. The forecast ends. What followed in May 1995 is *[to verify on BBC Genome]*. |
 | 14 | 01:02 | Rehearsing what he'd like to say to her: **"You should go somewhere with a garden. You always wanted a garden."** | 01:02 | Says it to Nell. She lifts her bag from the chair and goes to the bedroom to pack. | Barrow notes *"talks of a garden"*. **Dream fragment:** a woman with one green earring lifting a bag, in a kitchen with swallows on the tiles. |
-| 17 | 01:05 | Folds his sheet and puts it in the atlas, next to the 1993 note. | 01:05 | Tears off the notepad page, folds it and puts it… **[open: P1]** | Folds his note and puts it in his atlas. |
+| 17 | 01:05 | Folds his sheet and puts it in the atlas, next to the 1995 note. | 01:05 | Tears off the notepad page, folds it and puts it… **[open: P1]** | Folds his note and puts it in his atlas. |
 | 22 | 01:10 | Texts Nell from his current phone: **"I already know how this ends. You should go somewhere with a garden."** | 01:10 | Sends the same from his old phone to Nell, who is packing in the next room. | No phone. Barrow notes *"moves thumb across palm"*. |
 | 24 | 01:12 | Looks up at the kitchen door, thinking he heard someone. The room seems to settle. He notes the time. **He remembers all of it.** | 01:12 | Looks up. Nell is in the doorway with the bag: *"Then I'll go."* **The rhyme breaks, and the fold closes.** Adam "comes back". All he experiences is this. | Looks towards the door. Barrow notes *"episode ends"*. He sleeps within minutes. |
 
@@ -143,7 +143,7 @@ Each entry records its type, its origin, its chain of custody (for matter) or it
 |---|---|---|---|---|---|
 | L1 | Green glass earring | Matter | Bought by Nell, Y−4 Thu → falls under the fridge, Thu ~23:30 → found W1 Thu → lost through a grating, W1 Fri. Not recovered. | W1 | Ordinary |
 | L1c | Adam's certainty he'll lose it | Conviction | F1, from Friday to Thursday | W1 | Fold (shallow) |
-| L2 | The 1993 atlas note | Matter | Homework paper, written at K1 F+6 by a child's hand → atlas → bedroom shelf for 31 years → found W2 → his flat | W2 | Ordinary chain, content from a fold |
+| L2 | The 1995 atlas note | Matter | Homework paper, written at K1 F+6 by a child's hand → atlas → bedroom shelf for 31 years → found W2 → his flat | W2 | Ordinary chain, content from a fold |
 | L3 | Adam's Week 6 copy | Matter | Exercise paper from his mother's house, written at K3 F+6 → atlas | W6 (made) | Ordinary |
 | P1 | The Y−4 notepad page | Matter | Written at K2 F+6 → location **[open]** | Not found | Ordinary chain, content from a fold |
 | L4 | *"I already know how this ends"* | Information | Said and written at K1, K2 and K3 (a note at each end), and sent as a text at K2 and K3. K3 Adam knows it only from L2, Nell's account and L10. | W2 | **Loop, no origin** |
@@ -175,7 +175,7 @@ Each entry records its type, its origin, its chain of custody (for matter) or it
 
 The brief's provenance mechanic says the novel must make Adam tell *information with no apparent source* apart from *information with genuinely no source*. These two entries are that distinction made concrete.
 
-- **L18** looks sourceless, because it appears in a 1993 letter before Nell ever says it. But it has an origin, which Adam can find: Nell's old email. It entered the Knot from outside.
+- **L18** looks sourceless, because it appears in a 1995 letter before Nell ever says it. But it has an origin, which Adam can find: Nell's old email. It entered the Knot from outside.
 - **L4** looks like it must have a source somewhere. It doesn't.
 
 Adam traces both the same way, and gets two different answers.
@@ -194,6 +194,26 @@ Adam traces both the same way, and gets two different answers.
 | Do both accounts of the break-up survive? | Yes. Nell's covers 00:48–01:12 on Friday. Adam's covers the rest. Neither is false. |
 | Are the dates explicit? | Yes. K2's window is Friday, though both of them call it "that Thursday". The diary is on the Thursday page. Text timestamps show Fri (Y−4) and Thu (W6). |
 | Does anything depend on the ending? | No. See document 03, §7. |
+
+## 6a. Evidence audit (draft 1.3)
+
+The editorial review warned that if a reader finds one major inconsistency in the physical evidence, the whole mystery loses credibility. This audit checks each piece of fair-play evidence against how the real object behaves.
+
+| Evidence | The problem a sharp reader would spot | Resolution |
+|---|---|---|
+| **The Y−4 text (L10)** on Adam's old phone | He sent it from his own phone. Why didn't he see it in the thread at some point in the next four years? | **Fixed.** At 01:35 that night he archives the thread without opening it ("Couldn't look"), and he sets up his next phone from scratch without transferring messages. Both are in character, and the diary records the first. *Constraint:* the messaging app must let a thread be hidden without being deleted, and must not migrate history automatically. Settle which app this is before drafting W4. |
+| **The Y−4 memo (L8)** | The same question for Voice Memos. | He has never used the app before or since. A recording titled "Thursday" sits among none. That's plausible, but W4 should show him surprised that the app has anything in it at all. |
+| **The old phone itself** | Four years in a drawer. | The battery is flat and the charger is lost. W4 includes the small, true business of finding a cable, and of remembering the PIN (his mother's birthday). |
+| **The Tuesday memo's timestamp (L6)** | The recordings list already says Tuesday 00:50. Why does it take the forecast, in W7, to prove that it was recorded on Tuesday? | **Fixed by making Theory B explicit.** From the start, Adam's loop theory says the file *arrived* on Tuesday, and that the phone stamped it on arrival, as phones stamp downloads. The timestamp therefore can't refute the loop. The audio can: a recording made on Thursday would carry Thursday's forecast. Tuesday's carries Tuesday's, and it is a different performance from his deliberate Thursday memo. So there were two recordings, not one recording that travelled. *Constraint:* the W6 Tuesday chapter must have Adam state the arrival-stamp idea in his own words. |
+| **"Today 00:50"** (the fair-play clue) | It depends on how the app displays dates. | This is still to verify (rules, §8, note 9). There's a fallback: if the app shows only a date, the clue is "Tue" under the title. |
+| **The atlas notes (L2, L3)** | Pencil can't be dated, and poor line quality has adult explanations. | **Fixed.** The examiner's conclusion is now hedged (rules, §8, note 8). The fold is supported, not proved. The independent tie to 1995 is the GP letter's "wrote a short note which he would not show me". Indented writing in the homework book is offered as an option. |
+| **Adam's copy is on 1990s paper too (L3)** | Is that deliberate? | Yes. He uses exercise paper from the same stock in his mother's house, so paper can't tell the two notes apart and only the hand can. Say so in the W8 scene. |
+| **Barrow's timings (L12)** | Her watch could have been fast or slow. | The reveal rests on the **intervals** from F+0, not the absolute offset. Her notebook marks the start of the forecast in its own words ("R4 shipping fcst on, sorry"), so the alignment is inside the document. |
+| **The GP letter (L13)** | Would a consultant quote a child's confabulation in such detail? | It's plausible as an illustration, in a single paragraph: "for example, he spoke of a green earring 'under the fridge'". The letter's conclusion (non-epileptic, probably dissociative or parasomniac) is reasonable, and the book shouldn't treat it as a failure. |
+| **The two texts in Nell's thread (L10, L11)** | Do they sit in one thread? | Yes, if they're on the same platform and from the same number. Nell's phone shows both, four years apart. Adam's current phone shows only the new one. |
+| **Nell noticing the earring** | The draft opening had her say she didn't notice the loss until she reached Jo's. But at K2, F+4, she touches her ear when Adam speaks of it. | **Fixed in the opening.** She now says only "I lost one that night." How she found out is for W3: *he told her*, before she knew. |
+| **The diary page (L17)** | He wrote at 01:30 on the Thursday page. | That's consistent. People date a late-night entry to the day they're still living in. |
+| **The year** | The opening's long-wave line pins Y = 2026, so K1 is 1995, not 1993. | **Fixed** throughout (rules, §8, research note 0). |
 
 ## 7. Constraints for drafting
 

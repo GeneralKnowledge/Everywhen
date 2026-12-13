@@ -6,13 +6,13 @@
 
 *Sailing By* came on at a quarter to one, as it did every night, and Adam Rennick lay in the dark and waited for the voice.
 
-He had not slept without the shipping forecast since he was nine. As a boy he'd found it on his father's radio, a heavy long-wave set with a dial that glowed the colour of weak tea, and after his father left he had gone on finding it, night after night. It wasn't comfort exactly. It was a list. The sea was divided into areas, every area had a name, and every name was read out in the same order, whatever the weather was doing to the people out there in it. *Viking, North Utsire, South Utsire.* Nothing was left out. Nothing was read out of turn.
+He had not slept without the shipping forecast since he was eight. As a boy he'd found it on his father's radio, a heavy long-wave set with a dial that glowed the colour of weak tea, and after his father left he had gone on finding it, night after night. It wasn't comfort exactly. It was a list. The sea was divided into areas, every area had a name, and every name was read out in the same order, whatever the weather was doing to the people out there in it. *Viking, North Utsire, South Utsire.* Nothing was left out. Nothing was read out of turn.
 
 The long-wave set was on the kitchen windowsill. It had been silent since June, when the BBC switched long wave off, and he had moved the forecast to the small digital radio by his bed. He hadn't forgiven anyone for this. He knew that was unreasonable, and he left it unforgiven anyway.
 
-*And now the shipping forecast, issued by the Met Office on behalf of the Maritime and Coastguard Agency at double-oh-fifteen today.*
+*And now the shipping forecast, issued by the Met Office on behalf of the Maritime and Coastguard Agency at 0015 today.*
 
-*Forth, Tyne, Dogger.* Westerly five or six. Showers. Good, occasionally moderate.
+*Forth, Tyne, Dogger.* West five or six. Rough. Showers. Good, occasionally moderate.
 
 His mother had been dead for nine weeks. He knew it was nine because he had been counting, the way you count stairs in the dark: not to arrive anywhere, just to know where you are.
 
@@ -48,7 +48,7 @@ He was looking at the coat hooks in her hall, three brass hooks and a tartan sca
 
 In the car he sat with his hands on the wheel and didn't start the engine.
 
-The doctors had called them absences when he was small. His mother had called it *going away*: *he goes away sometimes, don't you, love*. There had been tests, an overnight stay at the Sick Kids, wires glued to his scalp, a kind woman with a radio. Afterwards he was told he would grow out of it, and to a large extent he had. He couldn't remember the last one. Two years ago? Three? He had never told anyone about them as an adult. There had never been anyone it seemed worth telling. Or there had been once, and he hadn't told her either.
+The doctors had called them absences when he was small. His mother had called it *going away*: *he goes away sometimes, don't you, love*. There had been tests, an overnight stay at the Sick Kids, wires glued to his scalp, a kind woman with a radio. Afterwards he was told he would grow out of it, and to a large extent he had. He couldn't remember the last one before today. Two years ago? Three? He had never told anyone about them as an adult. There had never been anyone it seemed worth telling. Or there had been once, and he hadn't told her either.
 
 He started the engine. The damage would wait. Damage always did.
 
@@ -128,7 +128,7 @@ He checked it in the car on the way to a fire claim in Dalkeith. He checked it w
 
 He thought about leaving it in the flat. He'd thought about it at breakfast, with the coat in his hand. That would have been the sensible thing, if he believed in the feeling. But he didn't believe in it. And if he didn't believe in it, then leaving it at home only proved that he did. He'd gone round this loop twice, then put the coat on and gone to work, which had felt at the time like a decision.
 
-He left the office at five. The rain had come in off the Forth in the late afternoon, the fine sideways rain that doesn't so much fall on Edinburgh as hang there waiting for people. He parked off Pilrig Street and walked down Leith Walk with his collar up and his hand in his pocket.
+He left the office at five. The rain had come in off the Forth in the late afternoon, the fine sideways rain that doesn't so much fall on Edinburgh as hang there waiting for people. He parked off McDonald Road and walked down Leith Walk with his collar up and his hand in his pocket.
 
 He knew this road. He'd walked it with Nell a hundred times, to the Polish deli, to the bar with the terrible quiz, to the bus stop on the nights she had an early start. The shops had changed. The light hadn't.
 
@@ -212,7 +212,7 @@ He was good at faces. Claimants' faces, at the moment the damage contradicted th
 
 "Then it's not yours?"
 
-"It's mine." She wasn't looking at him now. She was looking at the stairwell window, at the rain running down it. "I bought them that afternoon. A pair. In that shop on Raeburn Place that's gone now. I wanted to look nice. I thought if I looked nice it wouldn't feel like an ambush." She stopped. "I lost one that night. I didn't notice till I got to Jo's."
+"It's mine." She wasn't looking at him now. She was looking at the stairwell window, at the rain running down it. "I bought them that afternoon. A pair. In that shop on Raeburn Place that's gone now. I wanted to look nice. I thought if I looked nice it wouldn't feel like an ambush." She stopped. "I lost one that night."
 
 "That night," he said.
 
