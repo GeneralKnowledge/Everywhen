@@ -26,11 +26,13 @@ Everything in this document follows from which of these three relations two ends
 |---|---|---|---|
 | **Same line.** One end is in the other's past. | Adam in W8 and Adam at Y−3, on one line. | Only what the earlier end already lived. The later Adam can say nothing his past self didn't already hear. | The earlier end's experience is part of the later end's history, so it's fixed. Closed loops with no origin are possible here, and only here (R9). |
 | **Siblings.** Neither end is in the other's past. | Two Adams on different branches, after their fork. | Anything. What one says is genuinely new to the other. | Neither end's past constrains the other. Information has an origin: somebody chose it. |
-| **Shared root.** An end that is in the past of *both* branches. | Adam aged eleven, before any fork. | Only what is already in the shared past: **doubly fixed**. | Both branches inherit it. Anything placed there is found by every descendant Adam. |
+| **Shared root.** An end that is in the past of *both* branches. | Adam's childhood, for Prime and A1 (their fork is at K3). Note that the childhood itself forked on two contested nights, so it is shared by Adams on line A, not by every Adam (see [11](11-childhood-root-and-lapses.md), §3). | Only what is already in the shared past: **doubly fixed**. | Both branches inherit it. Anything placed there is found by every descendant Adam. |
 
 ### 2.3 How a fork happens (making document 04's rule exact)
 
-> **A fork happens when a lucid end does something other than what an earlier end on its own line has already enacted.**
+> **A fork happens whenever one end of a fold would have to do two incompatible things.**
+
+There are two ways that can happen. **Defiance**, the case this document is mostly about: a lucid end does something other than what an earlier end on its own line has already enacted. And **contest**: two lucid drivers on different lines drive the same gap end with different scripts. Contest matters for the childhood and is set out in [11](11-childhood-root-and-lapses.md), §2.1. What follows describes defiance.
 
 The earlier end's enactment is part of history and can't change. So the fold continues twice:
 
@@ -46,13 +48,34 @@ Both are fully Adam. Neither is a copy, and neither is the original (document 06
 3. **The leaving branch inherits orphaned effects.** Its past contains the earlier end's enactment, but on this branch nobody later caused it. A closed loop has no origin. An orphaned effect has no *cause*. The leaving Adam's own archive (diary, phone, other people's memories) records things he never did.
 4. **Only the leaver can tell.** The staying Adam experiences nothing unusual: he did what was always going to be done. The leaving Adam holds the evidence. **Every fork leaves someone behind who stayed.** (This matters a great deal for document 07.)
 
-### 2.4 The clock that tells branches apart: the forecast
+### 2.4 Telling branches apart: two independent detectors
 
-The late shipping forecast is already the anchor (R5a). The original Movement IV already teaches the reader that **different nights have different forecasts** (Tuesday's background forecast didn't match Thursday's). The hybrid model adds one fact:
+Reuben's review (13 December) was right that the first version leaned on a weak link: that one man not pressing *send* would visibly change the weather. The revised model has two detectors, and the primary one doesn't depend on the weather at all.
 
-> **Two sibling branches hear the same forecast on the same date for a while after their fork, and then the forecasts drift apart.**
+**The assumption both rest on, stated so it can be tested:**
 
-Weather is chaotic. A difference as small as one man not pressing *send* changes the atmosphere negligibly at first, and the difference grows until, after one to two weeks, the two branches have different weather, and so the Met Office issues different forecasts. *[Verify with a meteorologist: the usual figure for the limit of deterministic weather predictability is about two weeks. The fiction needs only "a week or two", and for the first differences to be small.]*
+> **After a fork, events with no prior cause (quantum events) happen independently in each branch.**
+
+If a branch were a deterministic copy of its parent, the two would go on agreeing about everything that wasn't touched by the deviation. If branches are separate histories, every genuinely random event after the fork comes out independently. That's a prediction, and Adam can test it (E6). If the detectors agreed after the fork, the branch theory would be wrong.
+
+#### Detector 1 (primary): ERNIE
+
+Premium Bond prizes are drawn each month by **ERNIE 5**, which since March 2019 has used a quantum random number generator from ID Quantique: single photons sent at a semi-transparent mirror, where each photon is either reflected or transmitted, and each outcome gives one bit. ([optics.org, 1 March 2019](https://optics.org/news/quantum-optics-chip-picks-uk-premium-bond-winners); [NS&I](https://nsandi-corporate.com/news-research/news/ernie-5-powering-premium-bonds-using-quantum-technology))
+
+- **Prediction:** every draw before the fork is identical in both branches. Every draw after it differs completely, from the first number.
+- **Resolution:** a month. It brackets the fork between two draws. K3 falls in mid-November 2026; the December draw is the first after it.
+- **Texture:** Margaret left Adam her Premium Bonds (W2, a plant). Adam checks them as people do. A1 checks his. The same holding: in one branch, a £25 prize in December; in the other, nothing. *[Verify how much of each month's winners list NS&I publishes: a full list, or only high-value winners plus a checker. The scene needs only that both men can check the same bond numbers.]*
+
+#### Detector 2 (corroborating): the forecast
+
+The late shipping forecast is already the anchor (R5a), and the original Movement IV already teaches the reader that **different nights have different forecasts**. The revised physical basis for drift:
+
+- The seed of the divergence isn't Adam's thumb. It's **every quantum event in the atmosphere after the fork**, each of which comes out independently in each branch (the assumption above). The differences start microscopic and everywhere.
+- In predictability theory, small-scale errors grow and cascade upwards to the scale of weather systems, and there is a finite horizon of about two weeks however small the initial difference is: Lorenz's 1969 result, sometimes called "the real butterfly effect". ([Physics Today](https://physicstoday.aip.org/features/the-real-butterfly-effect-and-maggoty-apples); [Palmer, Döring and Seregin, *Nonlinearity*, 2014](https://ui.adsabs.harvard.edu/abs/2014Nonli..27R.123P))
+- **Prediction:** sibling forecasts are identical for some days after the fork, show the first small differences at around ten days, and describe different weather by about three weeks.
+- **Honest caveat for the author:** whether the finite predictability limit is a rigorous property of the real atmosphere is still an open mathematical question. That's fine for fiction, and it's why the forecast is the *corroborating* detector, not the primary one. The book can have a scientist character make exactly that objection.
+
+**Why keep the forecast at all:** it's the detector the reader can see coming (E4's clue), and it's the one Adam can read through a fold without either man leaving his kitchen.
 
 This gives Adam a tool that suits him. He buys Met Office transcripts routinely from a commercial weather-data supplier, for dating events in his archaeology work (see [09](09-adams-livelihood.md); this replaces the firm's channel in the original bible's research note 6). Dating the spread of water damage back to the leak is his job. Dating a fork from the spread of a divergence between two forecasts is the same calculation.
 
@@ -63,7 +86,7 @@ This gives Adam a tool that suits him. He buys Met Office transcripts routinely 
 | Can two Adams exchange information without knowing which one originated it? | **Yes on the same line** (a closed loop: nobody originated it). **No between siblings**: one of them always remembers choosing it. So the test for a loop is that *nobody remembers choosing*. | E2, E5 |
 | Can one Adam discover something the other hasn't experienced yet? | **On the same line**, yes, but only what the earlier Adam will turn out to have heard: knowledge of your own future is self-fulfilling and can't be used against itself. **Between siblings**, a later sibling's "future" is a forecast for a *different world*, reliable only for what was settled before the fork. | E3, E7 |
 | Can two versions independently make contradictory decisions? | **Siblings**, freely, at no cost: they're separate people. **On one line**, only by forking. | E9 |
-| Can they prove they occupy different branches? | Yes: same date, different forecast. And the fork can be dated from the divergence curve. | E6 |
+| Can they prove they occupy different branches? | Yes, two independent ways: the first quantum draw after the fork differs (ERNIE); and the same date's forecast drifts apart after about ten days, which dates the fork from the divergence curve. | E6 |
 | Can a branch communicate with its parent without changing its past? | Yes. After the fork neither is in the other's past, so the channel is free. Before the fork (the shared root) both are bound, doubly. | E8 |
 
 ## 3. The cast of the experiments
@@ -100,12 +123,13 @@ Each has a question, a set-up, the predictions under the two models Adam is choo
 ### E3. The jotter ◆ *(Movement II–III)*
 
 - **Question:** Can I use a fold to change what I have?
-- **Set-up:** In Margaret's papers (Movement I, a plant), a page from Adam's school jotter: six numbers in his eleven-year-old hand, dated the week of an early National Lottery draw. *[Verify: the lottery began in November 1994; with K1 now in 1995, Adam is eleven in winter 1996–97.]* They didn't win. Prime looks up the real winning numbers for that draw. He can reach the child: the boy had lapses that winter, and a lapse is where a fold lands.
+- **Set-up:** In Margaret's papers (Movement I, a plant), a page from Adam's school jotter: six numbers in his eleven-year-old hand, dated the week of a National Lottery draw in the winter of 1996–97. *[Verify: the lottery began in November 1994; with K1 now in 1995, Adam is eleven that winter.]* They didn't win. Prime looks up the real winning numbers for that draw. Margaret's notebook records a **night** episode that week: the boy talking in his sleep at half past twelve, with the radio on. A daytime lapse would carry nothing (R12); a night with the forecast is a window ([11](11-childhood-root-and-lapses.md), §1).
 - **Predictions:** One history: he'll fail, somehow ordinarily. Hybrid: if he reads out the winning numbers, he forks, and the child *still writes what the jotter says*, because the child's end is in the past. **No branch ever gets the money.** Branching can't buy you a past.
-- **Result:** He reaches the child. He has the winning numbers in one hand and the jotter in the other. He reads **the jotter's numbers.** He tells himself afterwards that he *couldn't* read the others. The reader saw that he *didn't*.
-- **Cost:** a lapse in an eleven-year-old's maths lesson, recorded in his mother's notes.
+- **Result:** He reaches the child. He has the winning numbers in one hand and the jotter in the other. And there's **a second adult voice** at the child's end, his own voice, reading other numbers. He reads **the jotter's numbers.** He tells himself afterwards that he *couldn't* read the others. The reader saw that he *didn't*.
+- **What actually happened** ([11](11-childhood-root-and-lapses.md), §2.1 and §3): it was a **contested night**. The other voice was an Adam from another line, reading the winning numbers to *his* boy. The night forked. Prime was the A-driver: the cause, on his own line, of the jotter he found. And by turning up, he was half of the contest that made the **B childhood**, the one where Margaret played the numbers and there was money for a spring.
+- **Cost:** a boy talking in his sleep, recorded in his mother's notebook. And a branch.
 - **What Prime concludes:** "I couldn't change it." *Wrong. He chose not to.* The gap between *couldn't* and *didn't* is the book's whole question about responsibility, the same question as the break-up night.
-- **◆ Sovereign clue 4, "You are not ready":** Margaret's notes for that lapse record the boy saying an adult sentence she wrote down because it frightened her: *"You're not ready."* Prime assumes it was himself, refusing his own temptation. It isn't in anything he said. (See 07, §6.)
+- **◆ Sovereign clue 4, "You're not ready":** a few weeks later in Margaret's notebook, another night, another adult sentence she wrote down because it frightened her: *"You're not ready."* That was the **letter night**, when one driver stopped the boy writing to his father and another had him write ([11](11-childhood-root-and-lapses.md), §3.1, strand C). Prime assumes it was a later version of himself. He has no way to know. (See 07, §6.)
 
 ### E4. The teaching protocol *(Movement III; the first half of the reveal)*
 
@@ -126,9 +150,9 @@ Each has a question, a set-up, the predictions under the two models Adam is choo
 ### E6. Two transcripts *(Movement IV; the reveal)*
 
 - **Question (Reuben's fourth):** Can they prove they're on different branches?
-- **Set-up:** The pupil, it turns out, has been running his own tests. He suggests something Prime should have thought of: each of them gets the Met Office transcripts for the same run of dates and reads them to the other, line by line, through a fold.
-- **Predictions:** Same line, different nights: the transcripts differ from the first line. Sibling branches: identical up to and for a while past the fork, then diverging, with small differences first, then everywhere.
-- **Result:** identical up to and including the night of K3. Identical for nine more nights. Then *Southeast Iceland* has a different wind figure, then *Fair Isle* a different visibility, and by three weeks the two forecasts describe different weather. Prime plots the divergence and extrapolates it backwards, as he'd date a leak from a stain, and **lands on K3.**
+- **Set-up:** The pupil, it turns out, has been running his own tests. He suggests two things Prime should have thought of. First, both check Margaret's Premium Bonds against the November and December draws. Second, each gets the Met Office transcripts for the same run of dates and reads them to the other, line by line, through a fold.
+- **Predictions, stated before the results:** Same line, different nights: the transcripts differ from the first line, and the bonds can't be compared at all. Sibling branches: November's draw identical; **December's completely different**; the transcripts identical up to and for a while past the fork, then drifting.
+- **Result:** November matches. December doesn't: one of them has a £25 prize and the other has nothing. The transcripts are identical up to and including the night of K3, and for nine nights more. Then *Southeast Iceland* has a different wind figure, then *Fair Isle* a different visibility, and by three weeks the two forecasts describe different weather. Prime plots the drift and extrapolates it backwards, as he'd date a leak from a stain, and **lands on K3**, inside the window ERNIE already gave.
 - **The reveal, in three turns:**
   1. They're not past and future. They're **siblings, on the same night, in the same flat, one wall of a fork apart.**
   2. They then read each other their notebooks. **Same layout. Same numbering. Same tests in the same order, run on the same nights.** Each thought he was teaching. Each read the other's ignorance as *earliness*, because a man who assumes one line can only read "he doesn't know what I know" as "he's behind me". In a branching world, it can mean *beside* me.
@@ -148,7 +172,7 @@ Each has a question, a set-up, the predictions under the two models Adam is choo
 ### E8. The map ◆ *(Movement IV–V)*
 
 - **Question (Reuben's fifth):** Can a branch talk to its parent without changing its past?
-- **Set-up:** They compare everything before K3: diaries, childhood memories, the swallow tiles, the forecasts. Then everything after.
+- **Set-up:** They compare everything before K3: diaries, childhood memories, the swallow tiles, the forecasts. Then everything after. The hardest comparison is the one neither has ever spoken of: the **memories of things that didn't happen** from the winter they were eleven ([11](11-childhood-root-and-lapses.md), §3). They have the same three strands, mismatch for mismatch: the red bike, the week on Arran, the father at the door on Christmas Eve. It's the first time either has had a witness to them.
 - **Prediction:** before the fork, identical, because it's one past. After it, free communication and no change to either past.
 - **Result:** confirmed. They draw the shape of their history on a sheet of paper: a **Y**, the trunk, the fork at K3 and two arms. Prime keeps the drawing.
 - **◆ Sovereign clue 3, "the map":** A1 has been folding longer, and wider. When he describes the other voices he's met, and what they've told him, the Y is far from the whole picture. The sheet grows: forks off forks, a great branching shape, with **regions of it nobody can reach**, nights no fold will land on, however carefully the conditions are set (this is also ◆ **clue 5, "the pull"**, first seen as experiments that keep failing on particular dates, which Prime blames on the weather).
@@ -190,6 +214,7 @@ The same nine experiments produce opposite conclusions, because each Adam genera
 
 ## 8. To verify
 
-- The predictability horizon for weather, and how quickly two near-identical atmospheres would produce different *forecasts* (not just different weather). A meteorologist.
+- The predictability horizon for weather, and how quickly two near-identical atmospheres would produce different *forecasts* (not just different weather). A meteorologist. (Background now cited in §2.4.)
+- How much of each month's Premium Bonds winners list NS&I publishes, and how a holder checks their numbers.
 - The date of the first National Lottery draw (November 1994) and how a child of eleven would have come across the numbers.
 - Whether Met Office transcripts for 2020s nights are available through commercial weather-data providers, as research note 6 assumes.

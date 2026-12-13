@@ -14,8 +14,9 @@ Adam earns an irregular, comfortable living as a discreet **broker of inventions
 This has to obey the rules readers will learn, or the job becomes a superpower with no source.
 
 - **Nothing travels, and memory is physical** (01, R2 and R10). Adam can't download anything. He can only have what his own brain lived through.
-- **The fragments come from the lapses.** Since he was nine, Adam has had lapses (R12, canon). In 07, the lapses in the winter he was eleven are other Adams reaching into the **shared root**, his childhood, which every Adam inherits. A gap end keeps dream fragments (01, R6). **What the boy kept from those reaches were pieces of other worlds' knowledge**: half a diagram, a reaction scheme, a surname, a word that meant nothing in 1996.
+- **The fragments come from driven night folds, not from lapses.** *(Revised after Reuben's review; the full mechanism is in [11](11-childhood-root-and-lapses.md).)* Daytime lapses are near-folds and carry **nothing** (canon R12, unchanged). But from nine to thirteen, on nights the boy fell asleep to the forecast, later Adams sometimes drove him (11, §1). A gap end keeps dream fragments of what the driver saw and said (01, R6). **What the boy kept from those nights were pieces of other worlds' knowledge**: half a diagram, a name, a short phrase, a few digits, never more than a sleeping child can keep (11, §4, L3).
 - **That accounts for Reuben's texture exactly:** *"sometimes he remembers the concept, sometimes a diagram, sometimes the name of the researcher."* Dream fragments are partial by nature.
+- **And it bounds the trade.** Everything Adam has ever sold has to fit inside the windows Margaret's notebook records: under thirty hours of a boy's half-sleep (11, §4, L8). He can never "remember" a forty-step synthesis or a working program. He gets a picture of the answer, and his collaborators have to find the road to it. That's why most of his leads die, and why he needs other people.
 - **Why other histories have inventions this one doesn't** (08, §2.4): branches drift apart, slowly at first and then completely. A branch that forked in Adam's childhood can, by 2026, have different research, different companies and different breakthroughs. The fragments come from Adams living years ahead on those branches, so some describe things that **in their own world were invented years after 2026**. That's what *"a design that shouldn't exist for another fifteen years"* means: fifteen years ahead in the world it came from.
 - **The people exist here.** Every branch is a fork of *Adam's* life, so the past before each fork is shared. A battery chemist who made a breakthrough in another branch was born in this one too. She is probably alive, working on something else, unaware. **IP archaeology is, at bottom, finding the people.**
 
@@ -60,6 +61,16 @@ A small, discreet network, not a company. Roles are provisional; names are left 
 | **IP archaeology** | He traces whether this world holds any trace of something he remembers. | The investigative engine for the whole book. It also makes him the natural person to find **E6's divergence** (08) and to notice patterns in what crosses: that's where the Sovereign clues can live (§9). |
 
 **A complication Reuben raised, answered by the rules:** *"What happens when Adam sells an invention another Adam independently developed?"* Under 08's model, the fragment has an origin: some Adam, on some branch, learned it, and passed it into the root. The other Adam's claim is real, and unenforceable. The one person in Adam's own world who could make a claim is the researcher who, here, never made the breakthrough.
+
+## 6a. Adam's own patents, in law
+
+Every patent application must identify the inventor, who must be a natural person and the "actual deviser" (Patents Act 1977, ss. 7(3) and 13; *Thaler v Comptroller-General* [2023] UKSC 49). Adam's trade sits awkwardly on that:
+
+- He can't truthfully say he devised what he remembers. Nobody in this world did.
+- When a collaborator turns a fragment into a working method, the collaborator may well be the actual deviser of what's claimed. Adam's practice is to name them, and take his share by contract. That's honest, and it's also why his income is irregular.
+- A dream fragment in a boy's head isn't public, so it's never prior art against anyone. The danger runs the other way: anything Adam *says* to someone free to use it could, in principle, be a public disclosure (10, §2.1). **He's careful about talking.** The ferry is the one time he wasn't, and he doesn't remember it.
+
+*[Verify with a UK patent attorney before any scene turns on it.]*
 
 ## 7. The opening hook, and a proposal for "the inventor is the mystery"
 

@@ -27,15 +27,19 @@ The scale shouldn't be asserted. It should follow from the mechanism, so a reade
 **Before the Sovereign** *(the network's own history; told to Prime, if at all, by A1 or a voice A1 has met)*:
 
 - Adams forking recklessly, each convinced, like A1, that refusal escapes consequences. Branches full of **orphaned effects** (08, §2.3): pasts that record things nobody on that branch did. Adams who lose their grip on which of their memories they caused.
-- **Crowding at the root.** Every descendant Adam shares the same childhood (08, §2.2, the "shared root"). Anything placed there reaches every Adam who will ever exist. So the root is the most valuable place in the structure, and in the chaos many Adams tried to reach it at once. Too many reaches with no anchor are lapses (canon R12). **That is the winter of the lapses.** The boy at eleven "going away" in maths lessons is the root being fought over.
+- **Crowding at the root.** Every Adam descended from a given childhood shares it (08, §2.2). Anything a driver causes there, every one of those Adams inherits. So the childhood is the most valuable place in the structure, and in the chaos many Adams tried to reach it at once. Two things followed, both now precise ([11](11-childhood-root-and-lapses.md)):
+  - **Failed reaches**, with no anchor, were near-folds: daytime absences that carry nothing (canon R12, unchanged).
+  - **Contested nights**: two drivers with different scripts on one night. Each contest forks the childhood (11, §2.1). The winter Adam was eleven had at least two, which is why he remembers **three childhoods** (11, §3). In the chaos, the childhood was being split by the men it would grow into.
 
-**The order he imposed:** access to the root. He controls who speaks into the shared childhood, and what is said there. That's why his power is informational, as Reuben wants: **whoever speaks into the root has spoken to every Adam before that Adam could think for himself.** An Adam can believe he independently discovered something, and be right that nobody told him *recently*.
+**The order he imposed (one reading):** one driver per night. No more contests, so no more childhood forks. That's why his power is informational, as Reuben wants: **whoever drives the childhood has spoken to every Adam on that line before that Adam could think for himself.** An Adam can believe he independently discovered something, and be right that nobody told him *recently*.
 
-**A plant that makes the chaos and the order visible in canon:** Margaret's notes of his episodes. Many in the winter he was eleven; then, quite suddenly, few. The doctors called it growing out of it. It is the night the root fell quiet. *[Optional; it fits R12 and the GP letter without changing either.]*
+**The hard limits on that power** are set out in 11, §4 (L1–L8), and they bind him like anyone else: only at night, only with the forecast, only 1994–98, only what a sleeping boy keeps (an image, a phrase, a name, a few digits), only what a boy's hand can do, nothing new, one driver per night, and a total budget of **under thirty hours** per childhood line. Everything the Sovereign could ever have told Prime's line fits in that. The mystery stays falsifiable: anything Adam knows that fits no window didn't come from the childhood, and so didn't come from him that way.
 
-**If Adam's livelihood is adopted ([09](09-adams-livelihood.md)):** the fragments of other worlds' inventions that Adam has made his living from since boyhood were left in him by reaches into the root. Whoever controls the root is, without Adam knowing it, his supplier. Whether the fragments were given to him, leaked to him, or are debris from the chaos stays open. **Clue opportunity:** through his archaeology, Adam can notice a pattern in what he has never received, whole fields where he has no fragments at all, which lines up with the unreachable regions of the map (§6, clues 3 and 5).
+**A plant that makes the chaos and the order visible in canon:** Margaret's notebook of his episodes. Many in the winter he was eleven; thinning in spring 1997; none after 1998. The doctors called it growing out of it. 11, §3.2 gives a mechanical reading (the sibling childhoods drifting out of rhyme). The Sovereign reading is that the order arrived. **Both fit the notebook, and that's deliberate:** it's one more place where the book doesn't settle whether there's anyone there.
 
-**His argument, which may be right:** *"Without me, there would be no civilisation, only a billion men in incoherent worlds, and a child who never came back from a lapse."*
+**If Adam's livelihood is adopted ([09](09-adams-livelihood.md)):** the fragments of other worlds' inventions that Adam has made his living from since boyhood were left in him by **driven** night folds in his childhood (never by daytime lapses, which carry nothing: 11, §1). Whoever controls the root is, without Adam knowing it, his supplier. Whether the fragments were given to him, leaked to him, or are debris from the chaos stays open. **Clue opportunity:** through his archaeology, Adam can notice a pattern in what he has never received, whole fields where he has no fragments at all, which lines up with the unreachable regions of the map (§6, clues 3 and 5).
+
+**His argument, which may be right:** *"Without me, there would be no civilisation, only a billion men in incoherent worlds, and a childhood split into pieces by the men it grew into."*
 
 ## 4. His limits, derived from the rules
 
@@ -45,6 +49,7 @@ Reuben asked that the Sovereign have understandable limitations. These aren't gr
 |---|---|---|
 | **He can't change the root, only occupy it.** | The shared root is doubly fixed (08, §2.2). | Everything he says into the childhood was always there. He can't write anything new into it. Whether he *chose* those words or merely fills the place where they were always spoken is a version of the book's central question, and it's open. |
 | **He can't reach before Adam's birth or after his death.** | Folds join moments of Adam's life. | His civilisation exists only inside one lifetime of calendar time. There is no "centuries ago", only "in our childhood". |
+| **He has under thirty hours.** | 11, §4, L8. | Per childhood line, the whole of his influence on that line's childhood fits in fewer than thirty hours of a boy's half-sleep, in fragments a boy can keep. |
 | **He can't move anything.** | Nothing travels (04, §2.1). | No technology crosses, only knowledge, enacted by local hands with local means. A billion Adams still each live in one body, in one world. |
 | **He can barely reach ordinary Adams directly.** | Rhyme: folds need similar states and situations. | The Sovereign is now very unlike a man in a kitchen in Marchmont. He reaches Prime only through **chains** of Adams, each rhyming with the next. His influence is slow, indirect and lossy, like rumour. |
 | **He can't reach Nell, or anyone else.** | Nobody else is ever in a fold (canon). | This is absolute. Whatever he controls, it's Adams. |
@@ -78,7 +83,7 @@ Reuben's six clues, mapped onto the experiments in document 08 and the movements
 | **1. The impossible agreement** | 08 E6, third turn, held back to Movement V | Prime and A1 designed the same notebook because they're the same man. | The layout is in the atlas, in a child's hand, from the winter of the lapses. Both were taught in the root. |
 | **2. The absent Adam** | Movement V, through A1 | A1 mentions a voice that "stopped", and changes the subject. An Adam who stopped folding, as the Survivor-type in the earlier proposal wanted to. | A region of the map no one will name, and an Adam nobody will discuss. Excluded, or something worse. |
 | **3. The map** | 08 E8 | A diagram of a branching history, the natural thing for two engineers of evidence to draw. | Too regular. Pathways missing in a pattern. |
-| **4. "You're not ready."** | 08 E3, in Margaret's notes | Prime assumes it was himself, refusing his own temptation at the jotter. | He never said it. It came from the root. |
+| **4. "You're not ready."** | 08 E3; 11 §3.1 (the letter night), in Margaret's notebook | Prime assumes it was a later version of himself. | Someone stopped the boy writing to his father, and kept Prime's line from becoming the childhood where his father came back. Prime never finds out who. |
 | **5. The pull** | 08 E8, and Movement IV generally | Certain nights won't fold, and Prime blames the weather, the radio, himself. | The unreachable nights are the same ones A1 can't reach. Something is occupying them. |
 | **6. "Only one who matters."** | Late Movement V, from a voice A1 has met | Refused explanation. | The Sovereign, or Prime (§5). Never resolved. |
 
@@ -105,7 +110,7 @@ Every element must be readable both ways.
 | Element | If he's one Adam who became powerful | If he's an emergent collective that believes it's Adam |
 |---|---|---|
 | Control of the root | He fought for it and won. | No one holds it. A billion Adams converged on the same words, and the converging *is* the control. |
-| "You're not ready." | His voice. | Everyone's voice, at once, in agreement. |
+| "You're not ready." | His voice, as the A-driver on the letter night. | The voice of whichever Adam the network let drive that night. |
 | The order after the chaos | He imposed it. | It precipitated out, as a consensus does. |
 | Interest in Prime | A choice. | A gradient: the network leans toward the staying line the way water leans downhill. |
 | The coda's "figure" | Him. | Whatever the network presents as a face. |
