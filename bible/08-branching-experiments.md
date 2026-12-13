@@ -93,14 +93,14 @@ Each has a question, a set-up, the predictions under the two models Adam is choo
 - **Question:** If I speak to my past self, is what I say already fixed?
 - **Set-up:** Prime finds the Y−3 diary for the dated night. It reads: *"Voice again. Mine. Said something about Finisterre. Didn't sleep."* He prepares to say something unrelated in tonight's fold.
 - **Predictions:** One history: whatever he means to say, he'll end up saying *Finisterre* (he'll find a reason). Hybrid: if he deviates knowingly from the diary, he forks.
-- **Result:** He means to say something else, and then the reason arrives on its own: he's explaining the dating method to his younger self, and the 1993 sea area he's using as an example is **Finisterre** (renamed FitzRoy in 2002; original bible, research note 4). The loop closes without his trying. He didn't know he was conforming until afterwards.
+- **Result:** He means to say something else, and then the reason arrives on its own: he's explaining the dating method to his younger self, and the 1995 sea area he's using as an example is **Finisterre** (renamed FitzRoy in 2002; original bible, research note 4). The loop closes without his trying. He didn't know he was conforming until afterwards.
 - **Cost:** Y−3 Adam, alone after Nell, heard his own voice at night for months and told nobody. Prime is part of why that year was as bad as it was.
 - **What Prime concludes:** "The past is fixed." *Correct, for his own line.*
 
 ### E3. The jotter ◆ *(Movement II–III)*
 
 - **Question:** Can I use a fold to change what I have?
-- **Set-up:** In Margaret's papers (Movement I, a plant), a page from Adam's school jotter: six numbers in his eleven-year-old hand, dated the week of an early National Lottery draw. *[Verify: the first draw was in November 1994; Adam is eleven.]* They didn't win. Prime looks up the real winning numbers for that draw. He can reach the child: the boy had lapses that winter, and a lapse is where a fold lands.
+- **Set-up:** In Margaret's papers (Movement I, a plant), a page from Adam's school jotter: six numbers in his eleven-year-old hand, dated the week of an early National Lottery draw. *[Verify: the lottery began in November 1994; with K1 now in 1995, Adam is eleven in winter 1996–97.]* They didn't win. Prime looks up the real winning numbers for that draw. He can reach the child: the boy had lapses that winter, and a lapse is where a fold lands.
 - **Predictions:** One history: he'll fail, somehow ordinarily. Hybrid: if he reads out the winning numbers, he forks, and the child *still writes what the jotter says*, because the child's end is in the past. **No branch ever gets the money.** Branching can't buy you a past.
 - **Result:** He reaches the child. He has the winning numbers in one hand and the jotter in the other. He reads **the jotter's numbers.** He tells himself afterwards that he *couldn't* read the others. The reader saw that he *didn't*.
 - **Cost:** a lapse in an eleven-year-old's maths lesson, recorded in his mother's notes.
