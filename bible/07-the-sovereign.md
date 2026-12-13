@@ -33,6 +33,8 @@ The scale shouldn't be asserted. It should follow from the mechanism, so a reade
 
 **A plant that makes the chaos and the order visible in canon:** Margaret's notes of his episodes. Many in the winter he was eleven; then, quite suddenly, few. The doctors called it growing out of it. It is the night the root fell quiet. *[Optional; it fits R12 and the GP letter without changing either.]*
 
+**If Adam's livelihood is adopted ([09](09-adams-livelihood.md)):** the fragments of other worlds' inventions that Adam has made his living from since boyhood were left in him by reaches into the root. Whoever controls the root is, without Adam knowing it, his supplier. Whether the fragments were given to him, leaked to him, or are debris from the chaos stays open. **Clue opportunity:** through his archaeology, Adam can notice a pattern in what he has never received, whole fields where he has no fragments at all, which lines up with the unreachable regions of the map (§6, clues 3 and 5).
+
 **His argument, which may be right:** *"Without me, there would be no civilisation, only a billion men in incoherent worlds, and a child who never came back from a lapse."*
 
 ## 4. His limits, derived from the rules
@@ -44,7 +46,7 @@ Reuben asked that the Sovereign have understandable limitations. These aren't gr
 | **He can't change the root, only occupy it.** | The shared root is doubly fixed (08, §2.2). | Everything he says into the childhood was always there. He can't write anything new into it. Whether he *chose* those words or merely fills the place where they were always spoken is a version of the book's central question, and it's open. |
 | **He can't reach before Adam's birth or after his death.** | Folds join moments of Adam's life. | His civilisation exists only inside one lifetime of calendar time. There is no "centuries ago", only "in our childhood". |
 | **He can't move anything.** | Nothing travels (04, §2.1). | No technology crosses, only knowledge, enacted by local hands with local means. A billion Adams still each live in one body, in one world. |
-| **He can barely reach ordinary Adams directly.** | Rhyme: folds need similar states and situations. | The Sovereign is now very unlike a loss adjuster in a kitchen in Marchmont. He reaches Prime only through **chains** of Adams, each rhyming with the next. His influence is slow, indirect and lossy, like rumour. |
+| **He can barely reach ordinary Adams directly.** | Rhyme: folds need similar states and situations. | The Sovereign is now very unlike a man in a kitchen in Marchmont. He reaches Prime only through **chains** of Adams, each rhyming with the next. His influence is slow, indirect and lossy, like rumour. |
 | **He can't reach Nell, or anyone else.** | Nobody else is ever in a fold (canon). | This is absolute. Whatever he controls, it's Adams. |
 | **He can't make an Adam do anything.** | Lucid ends have agency; no fold makes another's decision (04, §6). | He shapes what Adams know. He never decides what they do with it. |
 | **He can't stop the staying line.** | Every fork leaves someone behind who stayed (08, §2.3, consequence 4). | However many Adams leave, one stays, by construction. See §5. |

@@ -54,7 +54,7 @@ The late shipping forecast is already the anchor (R5a). The original Movement IV
 
 Weather is chaotic. A difference as small as one man not pressing *send* changes the atmosphere negligibly at first, and the difference grows until, after one to two weeks, the two branches have different weather, and so the Met Office issues different forecasts. *[Verify with a meteorologist: the usual figure for the limit of deterministic weather predictability is about two weeks. The fiction needs only "a week or two", and for the first differences to be small.]*
 
-This gives Adam a tool that suits him. He's a loss adjuster who gets Met Office transcripts through his firm's weather-data channel (original bible, research note 6). Dating the spread of water damage back to the leak is his job. Dating a fork from the spread of a divergence between two forecasts is the same calculation.
+This gives Adam a tool that suits him. He buys Met Office transcripts routinely from a commercial weather-data supplier, for dating events in his archaeology work (see [09](09-adams-livelihood.md); this replaces the firm's channel in the original bible's research note 6). Dating the spread of water damage back to the leak is his job. Dating a fork from the spread of a divergence between two forecasts is the same calculation.
 
 ### 2.5 Answers to Reuben's five questions
 
